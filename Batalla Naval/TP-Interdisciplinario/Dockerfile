@@ -15,5 +15,5 @@ COPY --from=build /app/target/classes ./classes
 
 EXPOSE 5000
 
-CMD ["java", "-cp", "classes", "batallanaval.Servidor"]
+CMD ["java", "-cp", "classes", "Batalla_Naval.Servidor"]
 
